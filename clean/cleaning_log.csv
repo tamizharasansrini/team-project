@@ -1,0 +1,5 @@
+dataset,action,rows_before,rows_after,rows_changed
+sales,Remove repeated sale_id rows,713,663,50
+sales,Remove missing or invalid quantity/price rows,663,661,2
+sales,Normalize payment mode labels,661,661,0
+sales,Recalculate total_amount as quantity multiplied by unit_price,661,661,1

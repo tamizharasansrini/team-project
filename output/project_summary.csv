@@ -1,0 +1,2 @@
+total_revenue,total_bills,unique_customers_in_sales,units_sold,average_bill,top_product,top_category,busiest_month,busiest_weekday,low_stock_count,review_count,average_rating,python_total,pandas_total,sql_total
+197030.0,391,164,965,503.9130434782609,House Blend Coffee 350g,Coffee & Beverages,2025-06,Thursday,6,40,3.0,197030.0,197030.0,197030.0

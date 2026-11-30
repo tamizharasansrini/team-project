@@ -1,0 +1,41 @@
+review_id,customer_id,rating,review_text,sentiment
+R001,C001,5,Excellent coffee and friendly staff,Positive
+R002,C002,4,Good tea and pleasant atmosphere,Positive
+R003,C003,2,Snacks were not fresh,Neutral
+R004,C004,3,Dessert was good but slightly expensive,Neutral
+R005,C005,5,Best coffee in the area,Positive
+R006,C006,1,Delivery was very late,Negative
+R007,C007,4,Great taste and quick service,Positive
+R008,C008,2,Tea was not hot enough,Negative
+R009,C009,3,Average experience,Neutral
+R010,C010,1,Order was delayed during delivery,Neutral
+R011,C011,5,Fresh coffee and excellent service,Positive
+R012,C012,2,My favourite beverage was out of stock,Neutral
+R013,C013,4,Good quality and reasonable price,Positive
+R014,C014,3,Service was okay,Neutral
+R015,C015,1,Delivery took too long,Neutral
+R016,C016,5,Delicious snacks and desserts,Positive
+R017,C017,2,Product was unavailable when I visited,Neutral
+R018,C018,4,Enjoyed the tea and ambience,Neutral
+R019,C019,3,Food was decent,Neutral
+R020,C020,1,Very poor delivery experience,Negative
+R021,C021,5,Excellent cappuccino,Positive
+R022,C022,2,Cold coffee was not available,Negative
+R023,C023,4,Good service and tasty coffee,Positive
+R024,C024,3,Dessert quality could be better,Neutral
+R025,C025,1,Delivery was extremely slow,Negative
+R026,C026,5,Freshly prepared and delicious,Positive
+R027,C027,2,My order was out of stock,Neutral
+R028,C028,4,Good tea and helpful staff,Positive
+R029,C029,3,Average taste for the price,Neutral
+R030,C030,1,Received the order very late,Negative
+R031,C031,5,Wonderful coffee experience,Neutral
+R032,C032,2,The item I wanted was unavailable,Neutral
+R033,C033,4,Good quality and quick service,Positive
+R034,C034,3,Snacks were okay,Neutral
+R035,C035,1,Very disappointing delivery service,Neutral
+R036,C036,5,Excellent desserts,Positive
+R037,C037,2,My favourite product was out of stock,Neutral
+R038,C038,4,Good coffee and friendly staff,Positive
+R039,C039,3,Average overall experience,Neutral
+R040,C040,1,Delivery was delayed again,Neutral

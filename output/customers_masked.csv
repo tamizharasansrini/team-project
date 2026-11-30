@@ -1,0 +1,165 @@
+customer_id,name,phone,age,area,is_member,product_type
+C001,Aarav Sharma,0001,25.0,Indiranagar,Yes,Coffee
+C002,Ananya Rao,0002,32.0,Whitefield,No,Tea
+C003,Rohan Kumar,0003,28.0,Koramangala,Yes,Snacks
+C004,Diya Nair,0004,41.0,Jayanagar,No,Desserts
+C005,Arjun Mehta,0005,35.0,HSR Layout,Yes,Coffee
+C006,Meera Iyer,0006,23.0,Marathahalli,No,Beverages
+C007,Kabir Singh,0007,29.0,Indiranagar,Yes,Coffee
+C008,Sana Khan,0008,38.0,BTM Layout,No,Tea
+C009,Vikram Das,0009,45.0,Whitefield,Yes,Snacks
+C010,Isha Reddy,0010,33.0,Koramangala,No,Desserts
+C011,Aditya Rao,0011,27.0,Jayanagar,Yes,Coffee
+C012,Priya Menon,0012,34.0,HSR Layout,No,Beverages
+C013,Neha Sharma,0013,31.0,Indiranagar,Yes,Tea
+C014,Rahul Nair,0014,42.0,Marathahalli,No,Coffee
+C015,Anika Das,0015,26.0,BTM Layout,Yes,Desserts
+C016,Karan Mehta,0016,37.0,Whitefield,No,Snacks
+C017,Shreya Iyer,0017,24.0,Koramangala,Yes,Coffee
+C018,Dev Kumar,0018,30.0,Jayanagar,No,Tea
+C019,Tara Singh,0019,33.0,HSR Layout,Yes,Beverages
+C020,Manav Rao,0020,48.0,Indiranagar,No,Snacks
+C021,Riya Nair,0021,22.0,Marathahalli,Yes,Coffee
+C022,Varun Sharma,0022,33.0,BTM Layout,No,Desserts
+C023,Aditi Mehta,0023,36.0,Whitefield,Yes,Tea
+C024,Siddharth Das,0024,40.0,Koramangala,No,Coffee
+C025,Nisha Khan,0025,29.0,Jayanagar,Yes,Snacks
+C026,Akash Iyer,0026,52.0,HSR Layout,No,Beverages
+C027,Diya Menon,0027,27.0,Indiranagar,Yes,Coffee
+C028,Harish Kumar,0028,44.0,Marathahalli,No,Tea
+C029,Myra Rao,0029,21.0,BTM Layout,Yes,Desserts
+C030,Sameer Singh,0030,39.0,Whitefield,No,Snacks
+C031,Avni Sharma,0031,28.0,Koramangala,Yes,Coffee
+C032,Nikhil Nair,0032,46.0,Jayanagar,No,Beverages
+C033,Kiara Das,0033,25.0,HSR Layout,Yes,Tea
+C034,Abhishek Mehta,0034,35.0,Indiranagar,No,Coffee
+C035,Anjali Iyer,0035,33.0,Marathahalli,Yes,Desserts
+C036,Rehan Khan,0036,31.0,BTM Layout,No,Snacks
+C037,Swati Rao,0037,43.0,Whitefield,Yes,Coffee
+C038,Neil Kumar,0038,26.0,Koramangala,No,Tea
+C039,Amrita Menon,0039,34.0,Jayanagar,Yes,Beverages
+C040,Pranav Singh,0040,50.0,HSR Layout,No,Snacks
+C041,Leela Sharma,0041,30.0,Indiranagar,Yes,Coffee
+C042,Varsha Nair,0042,37.0,Marathahalli,No,Desserts
+C043,Arnav Das,0043,24.0,BTM Layout,Yes,Tea
+C044,Simran Mehta,0044,41.0,Whitefield,No,Coffee
+C045,Om Iyer,0045,33.0,Koramangala,Yes,Beverages
+C046,Divya Kumar,0046,28.0,Jayanagar,No,Snacks
+C047,Reyansh Rao,0047,45.0,HSR Layout,Yes,Coffee
+C048,Maya Singh,0048,33.0,Indiranagar,No,Tea
+C049,Anand Menon,0049,36.0,Marathahalli,Yes,Desserts
+C050,Navya Khan,0050,23.0,BTM Layout,No,Coffee
+C051,Anushka Sharma,0051,27.0,Whitefield,Yes,Coffee
+C052,Ritesh Rao,0052,39.0,Indiranagar,No,Tea
+C053,Malavika Nair,0053,32.0,Koramangala,Yes,Desserts
+C054,Suraj Kumar,0054,46.0,Jayanagar,No,Snacks
+C055,Prisha Mehta,0055,24.0,HSR Layout,Yes,Coffee
+C056,Advik Singh,0056,30.0,BTM Layout,No,Beverages
+C057,Keerthi Iyer,0057,35.0,Marathahalli,Yes,Tea
+C058,Armaan Khan,0058,28.0,Whitefield,No,Coffee
+C059,Shalini Das,0059,42.0,Indiranagar,Yes,Snacks
+C060,Vihaan Rao,0060,22.0,Koramangala,No,Desserts
+C061,Pranitha Menon,0061,37.0,Jayanagar,Yes,Coffee
+C062,Manish Sharma,0062,49.0,HSR Layout,No,Tea
+C063,Samaira Nair,0063,26.0,BTM Layout,Yes,Beverages
+C064,Jay Mehta,0064,33.0,Marathahalli,No,Snacks
+C065,Anirudh Kumar,0065,29.0,Whitefield,Yes,Coffee
+C066,Trisha Singh,0066,41.0,Indiranagar,No,Desserts
+C067,Krish Das,0067,25.0,Koramangala,Yes,Tea
+C068,Shanaya Rao,0068,36.0,Jayanagar,No,Coffee
+C069,Raghav Iyer,0069,44.0,HSR Layout,Yes,Beverages
+C070,Amaya Khan,0070,31.0,BTM Layout,No,Snacks
+C071,Tejas Menon,0071,27.0,Marathahalli,Yes,Coffee
+C072,Saisha Sharma,0072,38.0,Whitefield,No,Tea
+C073,Abhinav Nair,0073,23.0,Indiranagar,Yes,Desserts
+C074,Janvi Mehta,0074,34.0,Koramangala,No,Beverages
+C075,Arush Kumar,0075,47.0,Jayanagar,Yes,Coffee
+C076,Megha Singh,0076,29.0,HSR Layout,No,Snacks
+C077,Viha Das,0077,32.0,BTM Layout,Yes,Tea
+C078,Prateek Rao,0078,40.0,Marathahalli,No,Coffee
+C079,Ananya Menon,0079,25.0,Whitefield,Yes,Desserts
+C080,Kushal Sharma,0080,51.0,Indiranagar,No,Beverages
+C081,Diya Iyer,0081,28.0,Koramangala,Yes,Coffee
+C082,Ronit Khan,0082,36.0,Jayanagar,No,Tea
+C083,Sneha Nair,0083,43.0,HSR Layout,Yes,Snacks
+C084,Atharv Mehta,0084,24.0,BTM Layout,No,Desserts
+C085,Navya Rao,0085,33.0,Marathahalli,Yes,Coffee
+C086,Harsh Kumar,0086,45.0,Whitefield,No,Beverages
+C087,Mythili Das,0087,30.0,Indiranagar,Yes,Tea
+C088,Devika Singh,0088,39.0,Koramangala,No,Snacks
+C089,Reyansh Menon,0089,26.0,Jayanagar,Yes,Coffee
+C090,Anika Sharma,0090,35.0,HSR Layout,No,Desserts
+C091,Shreyas Nair,0091,48.0,BTM Layout,Yes,Beverages
+C092,Prisha Iyer,0092,27.0,Marathahalli,No,Coffee
+C093,Arnav Khan,0093,31.0,Whitefield,Yes,Tea
+C094,Ritika Mehta,0094,42.0,Indiranagar,No,Snacks
+C095,Samarth Rao,0095,23.0,Koramangala,Yes,Coffee
+C096,Kiara Menon,0096,37.0,Jayanagar,No,Desserts
+C097,Naveen Das,0097,29.0,HSR Layout,Yes,Beverages
+C098,Aadhya Kumar,0098,34.0,BTM Layout,No,Tea
+C099,Varun Singh,0099,46.0,Marathahalli,Yes,Coffee
+C100,Shreya Sharma,0100,28.0,Whitefield,No,Snacks
+C101,Aarohi Sharma,0101,26.0,Indiranagar,Yes,Coffee
+C102,Keshav Rao,0102,38.0,Whitefield,No,Tea
+C103,Shivani Nair,0103,31.0,Koramangala,Yes,Desserts
+C104,Akshay Kumar,0104,45.0,Jayanagar,No,Snacks
+C105,Meera Mehta,0105,24.0,HSR Layout,Yes,Coffee
+C106,Rudra Singh,0106,33.0,BTM Layout,No,Beverages
+C107,Anjali Iyer,0107,33.0,Marathahalli,Yes,Tea
+C108,Neil Khan,0108,29.0,Whitefield,No,Coffee
+C109,Shweta Das,0109,41.0,Indiranagar,Yes,Snacks
+C110,Ishaan Menon,0110,23.0,Koramangala,No,Desserts
+C111,Rhea Rao,0111,36.0,Jayanagar,Yes,Coffee
+C112,Manav Sharma,0112,48.0,HSR Layout,No,Tea
+C113,Anvi Nair,0113,27.0,BTM Layout,Yes,Beverages
+C114,Varun Mehta,0114,35.0,Marathahalli,No,Snacks
+C115,Kavya Kumar,0115,30.0,Whitefield,Yes,Coffee
+C116,Arjun Singh,0116,33.0,Indiranagar,No,Desserts
+C117,Diya Das,0117,25.0,Koramangala,Yes,Tea
+C118,Rahul Iyer,0118,39.0,Jayanagar,No,Coffee
+C119,Myra Menon,0119,32.0,HSR Layout,Yes,Beverages
+C120,Aditya Khan,0120,44.0,BTM Layout,No,Snacks
+C121,Pranavi Rao,0121,28.0,Marathahalli,Yes,Coffee
+C122,Karan Sharma,0122,37.0,Whitefield,No,Tea
+C123,Anushree Nair,0123,33.0,Indiranagar,Yes,Desserts
+C124,Dev Mehta,0124,46.0,Koramangala,No,Beverages
+C125,Sana Kumar,0125,22.0,Jayanagar,Yes,Coffee
+C126,Harish Singh,0126,34.0,HSR Layout,No,Snacks
+C127,Tara Iyer,0127,29.0,BTM Layout,Yes,Tea
+C128,Rehan Das,0128,42.0,Marathahalli,No,Coffee
+C129,Avni Menon,0129,26.0,Whitefield,Yes,Desserts
+C130,Nikhil Rao,0130,40.0,Indiranagar,No,Beverages
+C131,Samaira Sharma,0131,31.0,Koramangala,Yes,Coffee
+C132,Pranav Nair,0132,49.0,Jayanagar,No,Tea
+C133,Kiara Mehta,0133,24.0,HSR Layout,Yes,Snacks
+C134,Akash Kumar,0134,33.0,BTM Layout,No,Desserts
+C135,Shreya Singh,0135,35.0,Marathahalli,Yes,Coffee
+C136,Armaan Iyer,0136,27.0,Whitefield,No,Beverages
+C137,Neha Das,0137,43.0,Indiranagar,Yes,Tea
+C138,Vihaan Menon,0138,30.0,Koramangala,No,Snacks
+C139,Aditi Rao,0139,38.0,Jayanagar,Yes,Coffee
+C140,Ritesh Sharma,0140,51.0,HSR Layout,No,Desserts
+C141,Janvi Nair,0141,23.0,BTM Layout,Yes,Tea
+C142,Siddharth Mehta,0142,36.0,Marathahalli,No,Coffee
+C143,Amaya Kumar,0143,33.0,Whitefield,Yes,Beverages
+C144,Tejas Singh,0144,45.0,Indiranagar,No,Snacks
+C145,Prisha Das,0145,28.0,Koramangala,Yes,Coffee
+C146,Abhinav Iyer,0146,34.0,Jayanagar,No,Tea
+C147,Leela Menon,0147,41.0,HSR Layout,Yes,Desserts
+C148,Sameer Rao,0148,25.0,BTM Layout,No,Beverages
+C149,Navya Sharma,0149,32.0,Marathahalli,Yes,Coffee
+C150,Krish Nair,0150,33.0,Whitefield,No,Snacks
+C151,Simran Mehta,0151,39.0,Indiranagar,Yes,Tea
+C152,Arush Kumar,0152,26.0,Koramangala,No,Coffee
+C153,Divya Singh,0153,44.0,Jayanagar,Yes,Desserts
+C154,Om Das,0154,30.0,HSR Layout,No,Beverages
+C155,Anika Rao,0155,33.0,BTM Layout,Yes,Coffee
+C156,Jay Menon,0156,37.0,Marathahalli,No,Snacks
+C157,Saisha Iyer,0157,24.0,Whitefield,Yes,Tea
+C158,Ronit Sharma,0158,46.0,Indiranagar,No,Coffee
+C159,Megha Nair,0159,33.0,Koramangala,Yes,Beverages
+C160,Atharv Mehta,0160,28.0,Jayanagar,No,Desserts
+C161,Trisha Kumar,0161,33.0,HSR Layout,Yes,Coffee
+C162,Suraj Singh,0162,42.0,BTM Layout,No,Tea
+C163,Maya Das,0163,27.0,Marathahalli,Yes,Snacks
+C164,Prateek Rao,0164,35.0,Whitefield,No,Coffee

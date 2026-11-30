@@ -1,0 +1,41 @@
+review_id,customer_id,rating,review_text
+R001,C001,5,Excellent coffee and friendly staff
+R002,C002,4,Good tea and pleasant atmosphere
+R003,C003,2,Snacks were not fresh
+R004,C004,3,Dessert was good but slightly expensive
+R005,C005,5,Best coffee in the area
+R006,C006,1,Delivery was very late
+R007,C007,4,Great taste and quick service
+R008,C008,2,Tea was not hot enough
+R009,C009,3,Average experience
+R010,C010,1,Order was delayed during delivery
+R011,C011,5,Fresh coffee and excellent service
+R012,C012,2,My favourite beverage was out of stock
+R013,C013,4,Good quality and reasonable price
+R014,C014,3,Service was okay
+R015,C015,1,Delivery took too long
+R016,C016,5,Delicious snacks and desserts
+R017,C017,2,Product was unavailable when I visited
+R018,C018,4,Enjoyed the tea and ambience
+R019,C019,3,Food was decent
+R020,C020,1,Very poor delivery experience
+R021,C021,5,Excellent cappuccino
+R022,C022,2,Cold coffee was not available
+R023,C023,4,Good service and tasty coffee
+R024,C024,3,Dessert quality could be better
+R025,C025,1,Delivery was extremely slow
+R026,C026,5,Freshly prepared and delicious
+R027,C027,2,My order was out of stock
+R028,C028,4,Good tea and helpful staff
+R029,C029,3,Average taste for the price
+R030,C030,1,Received the order very late
+R031,C031,5,Wonderful coffee experience
+R032,C032,2,The item I wanted was unavailable
+R033,C033,4,Good quality and quick service
+R034,C034,3,Snacks were okay
+R035,C035,1,Very disappointing delivery service
+R036,C036,5,Excellent desserts
+R037,C037,2,My favourite product was out of stock
+R038,C038,4,Good coffee and friendly staff
+R039,C039,3,Average overall experience
+R040,C040,1,Delivery was delayed again

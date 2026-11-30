@@ -1,0 +1,7 @@
+product_id,product_name,category,product_type,cost_price,selling_price,stock_qty,reorder_level,supplier
+P01,House Blend Coffee 350g,Coffee & Beverages,Coffee,180,280,1,10,BeanCraft Suppliers
+P02,Cappuccino 13oz,Coffee & Beverages,Beverages,200,320,5,10,BrewHouse Distributors
+P03,Blueberry Cheesecake,Snacks & Desserts,Desserts,110,180,4,8,SweetTreat Foods
+P04,Chocolate Muffin,Snacks & Desserts,Snacks,90,160,3,8,BakeFresh Bakery
+P05,Green Tea 250g,Coffee & Beverages,Tea,100,170,2,8,TeaLeaf Traders
+P08,Cold Brew 500ml,Coffee & Beverages,Beverages,130,220,4,10,BrewHouse Distributors

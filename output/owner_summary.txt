@@ -1,0 +1,13 @@
+COFFEE SHOP - OWNER SUMMARY
+
+Verified cleaned revenue: Rs. 197,030.00
+Busiest month in the supplied records: 2025-06
+Top product by revenue: House Blend Coffee 350g
+Products at or below reorder level: 6
+
+Suggested actions (confirm with the detailed output files):
+1. Review and reorder products listed in output/low_stock_products.csv.
+2. Use output/monthly_revenue.csv and charts/ to plan staffing and stock for busy periods.
+3. Review output/review_sentiment.csv to identify customer feedback themes.
+
+Data note: findings are calculated from the supplied CSV files after the documented cleaning rules.

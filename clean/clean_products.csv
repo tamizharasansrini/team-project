@@ -1,0 +1,34 @@
+product_id,product_name,category,product_type,cost_price,selling_price,stock_qty,reorder_level,supplier
+P01,House Blend Coffee 350g,Coffee & Beverages,Coffee,180,280,1,10,BeanCraft Suppliers
+P02,Cappuccino 13oz,Coffee & Beverages,Beverages,200,320,5,10,BrewHouse Distributors
+P03,Blueberry Cheesecake,Snacks & Desserts,Desserts,110,180,4,8,SweetTreat Foods
+P04,Chocolate Muffin,Snacks & Desserts,Snacks,90,160,3,8,BakeFresh Bakery
+P05,Green Tea 250g,Coffee & Beverages,Tea,100,170,2,8,TeaLeaf Traders
+P06,Americano 12oz,Coffee & Beverages,Beverages,70,120,35,10,BrewHouse Distributors
+P07,Chocolate Brownie,Snacks & Desserts,Desserts,110,190,25,8,SweetTreat Foods
+P08,Cold Brew 500ml,Coffee & Beverages,Beverages,130,220,4,10,BrewHouse Distributors
+P09,Espresso Coffee 250g,Coffee & Beverages,Coffee,150,240,22,8,BeanCraft Suppliers
+P10,Filter Coffee 500g,Coffee & Beverages,Coffee,170,270,18,8,BeanCraft Suppliers
+P11,Masala Chai 250g,Coffee & Beverages,Tea,80,140,30,8,TeaLeaf Traders
+P12,Black Tea 250g,Coffee & Beverages,Tea,90,150,24,8,TeaLeaf Traders
+P13,Vanilla Latte 12oz,Coffee & Beverages,Beverages,120,210,20,8,BrewHouse Distributors
+P14,Mocha 12oz,Coffee & Beverages,Beverages,140,230,19,8,BrewHouse Distributors
+P15,Caramel Latte 12oz,Coffee & Beverages,Beverages,130,220,16,8,BrewHouse Distributors
+P16,Hot Chocolate 12oz,Coffee & Beverages,Beverages,100,180,21,8,BrewHouse Distributors
+P17,Blueberry Muffin,Snacks & Desserts,Snacks,85,150,14,6,BakeFresh Bakery
+P18,Chocolate Croissant,Snacks & Desserts,Snacks,100,170,17,6,BakeFresh Bakery
+P19,Red Velvet Cake Slice,Snacks & Desserts,Desserts,130,220,12,6,SweetTreat Foods
+P20,Classic Cheesecake,Snacks & Desserts,Desserts,120,200,15,6,SweetTreat Foods
+P21,Garlic Bread,Snacks & Desserts,Snacks,75,130,26,8,BakeFresh Bakery
+P22,Veg Sandwich,Snacks & Desserts,Snacks,90,160,20,8,BakeFresh Bakery
+P23,Chicken Sandwich,Snacks & Desserts,Snacks,120,200,18,8,BakeFresh Bakery
+P24,Potato Wedges,Snacks & Desserts,Snacks,70,130,28,8,BakeFresh Bakery
+P25,Iced Tea 500ml,Coffee & Beverages,Beverages,60,110,32,10,BrewHouse Distributors
+P26,Lemon Iced Tea 500ml,Coffee & Beverages,Beverages,65,120,27,10,BrewHouse Distributors
+P27,Orange Juice 300ml,Coffee & Beverages,Beverages,80,140,23,8,FreshSip Suppliers
+P28,Mango Smoothie 300ml,Coffee & Beverages,Beverages,100,180,16,8,FreshSip Suppliers
+P29,Strawberry Smoothie 300ml,Coffee & Beverages,Beverages,110,190,13,8,FreshSip Suppliers
+P30,Almond Cookies,Snacks & Desserts,Snacks,60,110,30,8,BakeFresh Bakery
+P31,Oatmeal Cookies,Snacks & Desserts,Snacks,65,120,25,8,BakeFresh Bakery
+P32,Apple Pie Slice,Snacks & Desserts,Desserts,100,180,14,6,SweetTreat Foods
+P33,Walnut Brownie,Snacks & Desserts,Desserts,115,190,19,6,SweetTreat Foods
