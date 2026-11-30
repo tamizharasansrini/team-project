@@ -80,3 +80,17 @@ CoffeeShop/
 - Review sentiment is a basic keyword baseline, not a trained NLP model.
 - AI/GenAI is not connected to an external provider in this offline terminal version. Use the generated, masked summaries as input to an approved AI tool only if your course requires a GenAI demonstration. Never upload unmasked phone numbers or personal data.
 - Results may differ from figures printed in the project brief because this program calculates from the actual CSV files included in the ZIP.
+
+
+
+
+
+
+
+
+
+
+
+"git add .
+git commit -m "Updated project"
+git push"
